@@ -2,7 +2,7 @@
 
 ##Contents
 * [References](#references)
-* [UPK File Header](#file-header)
+* [UPK File Header](File-Header)
 * [Name Table](#name-table)
 * [Export Table](#export-table)
 * [Import Table](#import-table)
