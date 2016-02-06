@@ -1,10 +1,10 @@
 ##Contents
 
-* [UPK File Header](#File-Header)
-* [Name Table](#Name-Table)
-* [Export Table](#Export-Table)
-* [Import Table](#Import-Table)
-* [Generations Table](#Generations-Table)
+* [UPK File Header](#file-header)
+* [Name Table](#name-table)
+* [Export Table](#export-table)
+* [Import Table](#import-table)
+* [Generations Table](#generations-table)
 
 ##File Header
 Size|Type|Name|Notes
