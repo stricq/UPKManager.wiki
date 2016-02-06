@@ -13,8 +13,8 @@ Size|Type|Name|Notes
 2 Bytes|int16|Version|Bns is 573
 2 Bytes|int16|LicenseeVersion| BnS is 1
 4 Bytes|int32|HeaderSize|Includes all of the Header, Name, Export, Import and Depends tables
-variable|[UpkString](#UpkString)|GroupName|BnS is "None"
-4 Bytes|uint32|[PackageFlags](#PackageFlags)|
+variable|[UpkString](#upkstring)|GroupName|BnS is "None"
+4 Bytes|uint32|[PackageFlags](#packageflags)|
 
 ##Name Table
 
