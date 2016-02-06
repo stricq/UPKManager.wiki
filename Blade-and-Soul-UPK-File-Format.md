@@ -23,16 +23,6 @@ I gathered all of this information from these locations on the web:
 * [Nexus Wiki](http://wiki.tesnexus.com/index.php/UPK_File_Format_-_XCOM:EU_2012)
 * This [PDF](https://github.com/stricq/UPKManager/blob/master/UPK_Format.pdf) which has more links inside it.
 
-##File Header
-Size|Type|Name|Notes
-----|----|----|-----
-4 Bytes|uint32|Signature|0x9e2a83c1
-2 Bytes|int16|Version|Bns is 573
-2 Bytes|int16|LicenseeVersion| BnS is 1
-4 Bytes|int32|HeaderSize|Includes all of the Header, Name, Export, Import and Depends tables
-variable|[UpkString](#upkstring)|GroupName|BnS is "None"
-4 Bytes|uint32|[PackageFlags](#packageflags)|
-
 ##Name Table
 
 ##Export Table
