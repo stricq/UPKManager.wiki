@@ -14,7 +14,7 @@ variable|[UpkString](Helper-Types#upkstring)|GroupName|BnS is "None"
 4 Bytes|int32|ImportCount|Count of entries in the Import Table
 4 Bytes|int32|ImportOffset|Pointer to the start of the Import Table
 4 Bytes|int32|DependsOffset|Pointer to the start of the Depends Data/Table
-16 Bytes|GUID|Package Global Unique Identifier
+16 Bytes|GUID|GUID|Package Global Unique Identifier
 variable|[UpkArray](Helper-Types#upkarray)|GenerationTable|Inline with the header
 4 Bytes|int32|EngineVersion|
 4 Bytes|int32|CookerVersion|
