@@ -1,5 +1,4 @@
-##Flags
-#####PackageFlags
+####PackageFlags
 Flag|Name|Description
 ----|----|-----------
 0x00000001|AllowDownload|Allow downloading package
