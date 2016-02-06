@@ -17,3 +17,11 @@ Flag|Name|Description
 0x20000000|NoExportData|
 0x40000000|Stripped|
 0x80000000|Protected|
+
+####CompressionFlags
+Flag|Name|Description
+----|----|-----------
+0x00000001|ZLIB|zLib compression
+0x00000002|LZO|Lzo compression
+0x00000004|LZX|Lzx compression
+0x00000008|LZO_ENC|Lzo compressed and encrypted
