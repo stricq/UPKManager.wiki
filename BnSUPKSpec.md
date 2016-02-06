@@ -17,6 +17,7 @@ I gathered all of this information from these locations on the web:
 * [EliotVU - Tables](http://eliotvu.com/news/view/35/deserializing-unreal-packages-tables)
 * [EliotVU - Unreal Library](https://github.com/EliotVU/Unreal-Library)
 * [Nexus Wiki](http://wiki.tesnexus.com/index.php/UPK_File_Format_-_XCOM:EU_2012)
+* This [PDF](https://github.com/stricq/UPKManager/blob/master/UPK_Format.pdf) which has more links inside it.
 
 ##File Header
 Size|Type|Name|Notes
