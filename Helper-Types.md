@@ -9,4 +9,4 @@ variable|char|String|String contents
 Size|Type|Name|Notes
 ----|----|----|-----
 4 Bytes|int32|Count|Count of items in the array
-variable|type|Data|Array items.  The type can be either GenerationTable or CompressedChunksTable
+variable|type|Data|Array items.  The type can be either GenerationTableEntry or CompressedChunk
