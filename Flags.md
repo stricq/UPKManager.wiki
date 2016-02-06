@@ -1,4 +1,4 @@
-####PackageFlags
+####Package Flags
 Flag|Name|Description
 ----|----|-----------
 0x00000001|AllowDownload|Allow downloading package
@@ -18,7 +18,7 @@ Flag|Name|Description
 0x40000000|Stripped|
 0x80000000|Protected|
 
-####CompressionFlags
+####Compression Flags
 Flag|Name|Description
 ----|----|-----------
 0x00000001|ZLIB|zLib compression
