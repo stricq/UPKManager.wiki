@@ -1,10 +1,22 @@
 ##Contents
-
+* [References](#references)
 * [UPK File Header](#file-header)
 * [Name Table](#name-table)
 * [Export Table](#export-table)
 * [Import Table](#import-table)
 * [Generations Table](#generations-table)
+
+##References
+I gathered all of this information from these locations on the web:
+
+* [Sippey Fun Labs](https://sites.google.com/site/sippeyfunlabs/blade-and-soul-a-unreal-3-based-game-mod-section/upk-format)
+* [Gildor's Forums](http://www.gildor.org/smf/index.php/board,21.0.html)
+* [Gildor's UModel Source](https://github.com/gildor2/UModel)
+* [EliotVU - Unreal Package File Format](http://eliotvu.com/page/unreal-package-file-format)
+* [EliotVU - Data Structures](http://eliotvu.com/news/view/34/deserializing-unreal-packages-data-structures)
+* [EliotVU - Tables](http://eliotvu.com/news/view/35/deserializing-unreal-packages-tables)
+* [EliotVU - Unreal Library](https://github.com/EliotVU/Unreal-Library)
+* [Nexus Wiki](http://wiki.tesnexus.com/index.php/UPK_File_Format_-_XCOM:EU_2012)
 
 ##File Header
 Size|Type|Name|Notes
@@ -37,3 +49,4 @@ Flag|Name|Description
 ----|----|-----------
 0x00000001|AllowDownload|Allow downloading package
 0x00000002|ClientOptional|Purely optional for clients
+0x00000004|ServerSideOnly|Only needed on the server side
