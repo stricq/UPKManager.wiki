@@ -5,6 +5,8 @@
 * [Export Table](#export-table)
 * [Import Table](#import-table)
 * [Generations Table](#generations-table)
+* [Helper Types](#helper-types)
+* [Flags](#flags)
 
 ##References
 I gathered all of this information from these locations on the web:
