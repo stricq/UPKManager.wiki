@@ -19,6 +19,6 @@ variable|[UpkArray](Helper-Types#upkarray)|GenerationTable|Inline with the heade
 4 Bytes|int32|EngineVersion|
 4 Bytes|int32|CookerVersion|
 4 Bytes|uint32|[CompressionFlags](Flags#compression-flags)|
-variable|[UpkArray](Helper-Types#upkarray)|CompressedChunkTable|
+variable|[UpkArray](Helper-Types#upkarray)|CompressedChunkTable|Inline with the header
 4 Bytes|uint32|Unknown1|Unknown random value
 4 Bytes|uint32|Unknown2|Always 0x00000000
