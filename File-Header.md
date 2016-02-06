@@ -20,3 +20,5 @@ variable|[UpkArray](Helper-Types#upkarray)|GenerationTable|Inline with the heade
 4 Bytes|int32|CookerVersion|
 4 Bytes|uint32|[CompressionFlags](Flags#compression-flags)|
 variable|[UpkArray](Helper-Types#upkarray)|CompressedChunkTable|
+4 Bytes|uint32|Unknown1|Unknown random data
+4 Bytes|uint32|Unknown2|Always 0x00000000
