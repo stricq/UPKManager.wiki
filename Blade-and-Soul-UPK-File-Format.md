@@ -30,11 +30,3 @@ I gathered all of this information from these locations on the web:
 ##Import Table
 
 ##Generations Table
-
-##Flags
-#####PackageFlags
-Flag|Name|Description
-----|----|-----------
-0x00000001|AllowDownload|Allow downloading package
-0x00000002|ClientOptional|Purely optional for clients
-0x00000004|ServerSideOnly|Only needed on the server side
