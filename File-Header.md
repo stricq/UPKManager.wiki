@@ -1,4 +1,3 @@
-##File Header
 Size|Type|Name|Notes
 ----|----|----|-----
 4 Bytes|uint32|Signature|0x9e2a83c1
