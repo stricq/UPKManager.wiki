@@ -22,6 +22,6 @@ Flag|Name|Description
 Flag|Name|Description
 ----|----|-----------
 0x00000001|ZLIB|zLib compression
-0x00000002|LZO|Lzo compression
-0x00000004|LZX|Lzx compression
-0x00000008|LZO_ENC|Lzo compressed and encrypted
+0x00000002|LZO|LZO compression (BnS use LZO compession)
+0x00000004|LZX|LZX compression
+0x00000008|LZO_ENC|LZO compressed and encrypted
