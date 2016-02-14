@@ -3,7 +3,7 @@
 ##Contents
 * [References](#references)
 * [UPK File Header](File-Header)
-* [Name Table](#name-table)
+* [Name Table](Name-Table)
 * [Export Table](#export-table)
 * [Import Table](#import-table)
 * [Generations Table](#generations-table)
@@ -22,8 +22,6 @@ I gathered all of this information from these locations on the web:
 * [EliotVU - Unreal Library](https://github.com/EliotVU/Unreal-Library)
 * [Nexus Wiki](http://wiki.tesnexus.com/index.php/UPK_File_Format_-_XCOM:EU_2012)
 * This [PDF](https://github.com/stricq/UPKManager/blob/master/UPK_Format.pdf) which has more links inside it.
-
-##Name Table
 
 ##Export Table
 
