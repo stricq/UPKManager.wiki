@@ -11,7 +11,7 @@
 * [Flags](Flags)
 
 ##References
-I gathered all of this information from these locations on the web:
+In addition to my own analysis, I gathered most of this information from these locations on the web:
 
 * [Sippey Fun Labs](https://sites.google.com/site/sippeyfunlabs/blade-and-soul-a-unreal-3-based-game-mod-section/upk-format)
 * [Gildor's Forums](http://www.gildor.org/smf/index.php/board,21.0.html)
